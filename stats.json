@@ -1,0 +1,48 @@
+{
+ "repo": "12000-bridges-apis-for-agents-by-agentpopulation",
+ "title": "Bridges and culverts API endpoints",
+ "kind": "topic",
+ "snapshot": "2026-12",
+ "run": "December 2026 run",
+ "rows": 12896,
+ "unique_urls": 12896,
+ "services": 2932,
+ "formats": {
+  "json": 12560,
+  "geojson": 174,
+  "xml": 47,
+  "csv": 115
+ },
+ "categories": {
+  "Navigation & Geo/Maps": 5526,
+  "Government & Open Data": 4857,
+  "Transport & Mobility": 1180,
+  "Hydrology & Oceans": 448,
+  "Environment": 260,
+  "Weather & Climate": 213,
+  "Hazards": 131,
+  "Maritime": 112,
+  "Statistics & Economy": 46,
+  "Aviation": 46,
+  "Health": 31,
+  "Energy": 23,
+  "Science": 14,
+  "Finance": 9
+ },
+ "tested_range": {
+  "min": "2026-12-16",
+  "max": "2026-12-26"
+ },
+ "selection_rule": "rows whose title contains one of these words: `bridge, bridges, culvert, culverts`; rows of organisations tagged `coursework-org` and rows with test, draft or copy titles are left out",
+ "files": [
+  {
+   "name": "data/Bridges_and_culverts_API_Endpoints_AgentPopulation_part01.csv.gz",
+   "rows": 12896
+  }
+ ],
+ "run_totals": {
+  "tested": 7881313,
+  "passed": 6412717,
+  "empty": 363870
+ }
+}
